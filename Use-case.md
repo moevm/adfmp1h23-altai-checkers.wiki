@@ -1,6 +1,6 @@
 # Макет приложения
 
-![Screenshot from 2023-02-20 23-40-54](https://user-images.githubusercontent.com/54911795/220195611-fd723cb0-1fad-403d-a501-4034223f3d42.png)
+![Screenshot from 2023-02-26 16-53-35](https://user-images.githubusercontent.com/54911795/221414690-77932b38-5b35-4ad9-ad7b-33df25fae6d7.png)
 Макет приложения представлен на рисунке, а также доступен по [ссылке](https://app.moqups.com/In4woDex5gQI09yzh0ZUGU983xHaCpA3/view/page/a880590a1)
 
 # Use case
